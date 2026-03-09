@@ -1,6 +1,6 @@
 SVP écrire vos noms + utilisateur github + choix ici.
 
-* Learner est un nom que vous proposer de créer.
+* Learner est un nom pour le Learner que vous proposer de créer.
 
 | Noms+github | choix d’issue | fonction R | Learner |
 | --- | --- | --- | --- |
