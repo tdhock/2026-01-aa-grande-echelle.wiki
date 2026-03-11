@@ -1,5 +1,6 @@
 SVP écrire vos noms + utilisateur github + choix ici.
 
+* fonction R devrait déjà exister dans un package R (vous allez seulement créer l’interface pour mlr3).
 * Learner est un nom pour le Learner que vous proposer de créer.
 
 | Noms+github | choix d’issue | fonction R | Learner |
