@@ -10,3 +10,4 @@ SVP écrire vos noms + utilisateur github + choix ici.
 | [Tino Roger](https://github.com/Tino-Rg) | [355](https://github.com/mlr-org/mlr3extralearners/issues/355) | |  |
 | [Antoine Sabatier](https://github.com/jesuisantoine) | [390](https://github.com/mlr-org/mlr3extralearners/issues/390) | |  |
 | [Florian Delage](https://github.com/2521o) | [357](https://github.com/mlr-org/mlr3extralearners/issues/357) | | LearnerGPBoost |
+| [Roberto samnick](https://github.com/roberto-martial) | [356](https://github.com/mlr-org/mlr3extralearners/issues/356) | | MixedEffectsRF |
