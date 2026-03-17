@@ -1,15 +1,17 @@
 SVP écrire vos noms + utilisateur github + choix ici.
 
-* les choix sont [les mlr3extralearners issues « Learner Request »](https://github.com/mlr-org/mlr3extralearners/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Learner%20Status%3A%20Request%22), svp ne pas choisir la même chose que quelqu’un d’autre.
+* les choix sont [les mlr3extralearners issues « Learner Request »](https://github.com/mlr-org/mlr3extralearners/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Learner%20Status%3A%20Request%22), svp ne pas choisir la même chose que quelqu’un d’autre.
 * fonction R devrait déjà exister dans un package R (vous allez seulement créer l’interface pour mlr3).
 * Learner est un nom pour le Learner que vous proposer de créer.
 
+[Créer une nouvelle ligne ici](https://github.com/tdhock/2026-01-aa-grande-echelle/wiki/_new)
+
 | Noms+github | choix d’issue | fonction R | Learner |
-| --- | --- | --- | --- |https://github.com/tdhock/2026-01-aa-grande-echelle/wiki/_new
-| [Dan Agyapong](https://github.com/EngineerDanny) | [426](https://github.com/mlr-org/mlr3extralearners/issues/426) | [`fuser::fusedL2DescentGLMNet()`](https://github.com/EngineerDanny/fuser/blob/master/R/l2_fusion.R#L210) | LearnerRegrFuser | 
-| [Tino Roger](https://github.com/Tino-Rg) | [355](https://github.com/mlr-org/mlr3extralearners/issues/355) | |  |
-| [Antoine Sabatier](https://github.com/jesuisantoine) | [390](https://github.com/mlr-org/mlr3extralearners/issues/390) | |  |
-| [Florian Delage](https://github.com/2521o) | [357](https://github.com/mlr-org/mlr3extralearners/issues/357) | | LearnerGPBoost |
-| [Roberto samnick](https://github.com/roberto-martial) | [356](https://github.com/mlr-org/mlr3extralearners/issues/356) | | MixedEffectsRF |
-| [Manh Hung Le](https://github.com/MomoNagi) | 
-| [Imane Chadli](https://github.com/imanechadli2003) |
+| --- | --- | --- | --- |
+| [Dan Agyapong](https://github.com/EngineerDanny) | [426](https://github.com/mlr-org/mlr3extralearners/issues/426) | [`fuser::fusedL2DescentGLMNet()`](https://github.com/EngineerDanny/fuser/blob/master/R/l2_fusion.R#L210) | LearnerRegrFuser |
+| [Tino Roger](https://github.com/Tino-Rg) | [355](https://github.com/mlr-org/mlr3extralearners/issues/355) |  |  |
+| [Antoine Sabatier](https://github.com/jesuisantoine) | [390](https://github.com/mlr-org/mlr3extralearners/issues/390) |  |  |
+| [Florian Delage](https://github.com/2521o) | [357](https://github.com/mlr-org/mlr3extralearners/issues/357) |  | LearnerGPBoost |
+| [Roberto samnick](https://github.com/roberto-martial) | [356](https://github.com/mlr-org/mlr3extralearners/issues/356) |  | MixedEffectsRF |
+| [Manh Hung Le](https://github.com/MomoNagi) |  |  |  |
+| [Imane Chadli](https://github.com/imanechadli2003) |  |  |  |
