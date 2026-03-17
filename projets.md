@@ -12,3 +12,4 @@ SVP écrire vos noms + utilisateur github + choix ici.
 | [Florian Delage](https://github.com/2521o) | [357](https://github.com/mlr-org/mlr3extralearners/issues/357) | | LearnerGPBoost |
 | [Roberto samnick](https://github.com/roberto-martial) | [356](https://github.com/mlr-org/mlr3extralearners/issues/356) | | MixedEffectsRF |
 | [Manh Hung Le](https://github.com/MomoNagi) | 
+| [Imane Chadli](https://github.com/imanechadli2003) |
