@@ -6,7 +6,7 @@ SVP écrire vos noms + utilisateur github + choix ici.
   * LearnerRegrTonNomIci pour régression
   * LearnerClassifTonNomIci pour classification
 
-[Créer une nouvelle ligne ici](https://github.com/tdhock/2026-01-aa-grande-echelle/wiki/_new)
+Créer une nouvelle ligne dans le tableau ci-dessous.
 
 | Noms+github | choix d’issue | fonction R | Learner |
 | --- | --- | --- | --- |
