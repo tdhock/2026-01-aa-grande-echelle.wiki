@@ -1,6 +1,6 @@
 SVP écrire vos noms + utilisateur github + choix ici.
 
-* les choix sont [les mlr3extralearners issues « Learner Request »](https://github.com/mlr-org/mlr3extralearners/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Learner%20Status%3A%20Request%22), svp ne pas choisir la même chose que quelqu’un d’autre.
+* les choix sont [les mlr3extralearners issues « Learner Request »](https://github.com/mlr-org/mlr3extralearners/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Learner%20Status%3A%20Request%22), svp ne pas choisir le même sujet que quelqu’un d’autre.
 * fonction R devrait déjà exister dans un package R (vous allez seulement créer l’interface pour mlr3).
 * Learner est un nom pour le Learner que vous proposer de créer.
   * LearnerRegrTonNomIci pour régression
