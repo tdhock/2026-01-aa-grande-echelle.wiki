@@ -6,7 +6,7 @@ SVP écrire vos noms + utilisateur github + choix ici.
   * LearnerRegrTonNomIci pour régression
   * LearnerClassifTonNomIci pour classification
 
-Créer une nouvelle ligne dans le tableau ci-dessous.
+Créer une ligne pour votre projet dans le tableau ci-dessous.
 
 | Noms+github | choix d’issue | fonction R | Learner |
 | --- | --- | --- | --- |
