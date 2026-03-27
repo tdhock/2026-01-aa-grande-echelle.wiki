@@ -15,5 +15,5 @@ Créer une ligne pour votre projet dans le tableau ci-dessous.
 | [Antoine Sabatier](https://github.com/jesuisantoine) | [390](https://github.com/mlr-org/mlr3extralearners/issues/390) |  |  |
 | [Florian Delage](https://github.com/2521o) | [357](https://github.com/mlr-org/mlr3extralearners/issues/357) |  | LearnerGPBoost |
 | [Roberto samnick](https://github.com/roberto-martial) | [356](https://github.com/mlr-org/mlr3extralearners/issues/356) |  | MixedEffectsRF |
-| [Manh Hung Le](https://github.com/MomoNagi) |  |  |  |
+| [Manh Hung Le](https://github.com/MomoNagi) | [403](https://github.com/mlr-org/mlr3extralearners/issues/403) |  |  |
 | [Imane Chadli](https://github.com/imanechadli2003) |[420](https://github.com/mlr-org/mlr3extralearners/issues/420) |  |  |
