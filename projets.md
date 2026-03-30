@@ -18,4 +18,6 @@ Créer une ligne pour votre projet dans le tableau ci-dessous.
 | [Manh Hung Le](https://github.com/MomoNagi) | [403](https://github.com/mlr-org/mlr3extralearners/issues/403) |  |  |
 | [Imane Chadli](https://github.com/imanechadli2003) |[420](https://github.com/mlr-org/mlr3extralearners/issues/420) |  |  |
 | [Mountaha Ndoye](https://github.com/Takha65) |[268](https://github.com/mlr-org/mlr3extralearners/issues/268) |  |  |
+| [Antoine Debin](https://github.com/AntoineDbn) |[567](https://github.com/mlr-org/mlr3extralearners/issues/567) |  |  |
+
 
