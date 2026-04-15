@@ -19,6 +19,6 @@ Créer une ligne pour votre projet dans le tableau ci-dessous.
 | [Imane Chadli](https://github.com/imanechadli2003) |[420](https://github.com/mlr-org/mlr3extralearners/issues/420) |  |  |
 | [Mountaha Ndoye](https://github.com/Takha65) |[268](https://github.com/mlr-org/mlr3extralearners/issues/268) |  | [LearnerClassifOPLS](https://github.com/Takha65/mlr3learners.ropls) |
 | [Antoine Debin](https://github.com/AntoineDbn) |[567](https://github.com/mlr-org/mlr3extralearners/issues/567) |  |  |
-| [Khalifa SECK](https://github.com/KhalifaSeck) | [487](https://github.com/mlr-org/mlr3extralearners/issues/487) | [`GPfit::GP_fit()`](https://rdrr.io/cran/GPfit/man/GP_fit.html) | LearnerRegrGPfit |
+| [Khalifa SECK](https://github.com/KhalifaSeck) | [487](https://github.com/mlr-org/mlr3extralearners/issues/487) | [`GPfit::GP_fit()`](https://rdrr.io/cran/GPfit/man/GP_fit.html) | [LearnerRegrGPfit](https://github.com/KhalifaSeck/mlr3learners.gpfit) |
 
 
