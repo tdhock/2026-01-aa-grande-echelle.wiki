@@ -11,7 +11,7 @@ Créer une ligne pour votre projet dans le tableau ci-dessous.
 | Noms+github | choix d’issue | fonction R | Learner |
 | --- | --- | --- | --- |
 | [Dan Agyapong](https://github.com/EngineerDanny) | [426](https://github.com/mlr-org/mlr3extralearners/issues/426) | [`fuser::fusedL2DescentGLMNet()`](https://github.com/EngineerDanny/fuser/blob/master/R/l2_fusion.R#L210) | LearnerRegrFuser |
-| [Tino Roger](https://github.com/Tino-Rg) | [355](https://github.com/mlr-org/mlr3extralearners/issues/355) |  |  |
+| [Tino Roger](https://github.com/Tino-Rg) | [355](https://github.com/mlr-org/mlr3extralearners/issues/355) |  | [LearnerRegrBam and LearnerClassifBam](https://github.com/Tino-Rg/mlr3bam) |
 | [Antoine Sabatier](https://github.com/jesuisantoine) | [390](https://github.com/mlr-org/mlr3extralearners/issues/390) |  |  |
 | [Florian Delage](https://github.com/floriandl) | [357](https://github.com/mlr-org/mlr3extralearners/issues/357) | [`GPBoost::gpboost()`](https://rdrr.io/cran/gpboost/man/gpboost.html) | LearnerRegrGPBoost |
 | [Roberto samnick](https://github.com/roberto-martial) | [356](https://github.com/mlr-org/mlr3extralearners/issues/356) |  | [LearnerRegrMERF](https://github.com/roberto-martial/mlr3merf) |
