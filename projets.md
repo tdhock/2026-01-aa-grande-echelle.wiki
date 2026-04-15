@@ -12,7 +12,7 @@ Créer une ligne pour votre projet dans le tableau ci-dessous.
 | --- | --- | --- | --- |
 | [Dan Agyapong](https://github.com/EngineerDanny) | [426](https://github.com/mlr-org/mlr3extralearners/issues/426) | [`fuser::fusedL2DescentGLMNet()`](https://github.com/EngineerDanny/fuser/blob/master/R/l2_fusion.R#L210) | LearnerRegrFuser |
 | [Tino Roger](https://github.com/Tino-Rg) | [355](https://github.com/mlr-org/mlr3extralearners/issues/355) |  | [LearnerRegrBam and LearnerClassifBam](https://github.com/Tino-Rg/mlr3bam) |
-| [Antoine Sabatier](https://github.com/jesuisantoine) | [390](https://github.com/mlr-org/mlr3extralearners/issues/390) |  |  |
+| [Antoine Sabatier](https://github.com/jesuisantoine) | [390](https://github.com/mlr-org/mlr3extralearners/issues/390) |  | [LearnerRegrRegressionForest](https://github.com/jesuisantoine/mlr3grf) |
 | [Florian Delage](https://github.com/floriandl) | [357](https://github.com/mlr-org/mlr3extralearners/issues/357) | [`GPBoost::gpboost()`](https://rdrr.io/cran/gpboost/man/gpboost.html) | [LearnerRegrGPBoost](https://github.com/floriandl/mlr3regrgpboost) |
 | [Roberto samnick](https://github.com/roberto-martial) | [356](https://github.com/mlr-org/mlr3extralearners/issues/356) |  | [LearnerRegrMERF](https://github.com/roberto-martial/mlr3merf) |
 | [Manh Hung Le](https://github.com/MomoNagi) | [403](https://github.com/mlr-org/mlr3extralearners/issues/403) | [`SpatialML::grf()`](https://rdrr.io/cran/SpatialML/man/grf.html) | [LearnerRegrGRF](https://github.com/MomoNagi/mlr3learners.spatialML) |
