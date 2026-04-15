@@ -15,7 +15,7 @@ Créer une ligne pour votre projet dans le tableau ci-dessous.
 | [Antoine Sabatier](https://github.com/jesuisantoine) | [390](https://github.com/mlr-org/mlr3extralearners/issues/390) |  |  |
 | [Florian Delage](https://github.com/floriandl) | [357](https://github.com/mlr-org/mlr3extralearners/issues/357) | [`GPBoost::gpboost()`](https://rdrr.io/cran/gpboost/man/gpboost.html) | LearnerRegrGPBoost |
 | [Roberto samnick](https://github.com/roberto-martial) | [356](https://github.com/mlr-org/mlr3extralearners/issues/356) |  | [LearnerRegrMERF](https://github.com/roberto-martial/mlr3merf) |
-| [Manh Hung Le](https://github.com/MomoNagi) | [403](https://github.com/mlr-org/mlr3extralearners/issues/403) | [`SpatialML::grf()`](https://rdrr.io/cran/SpatialML/man/grf.html) | LearnerRegrGRF |
+| [Manh Hung Le](https://github.com/MomoNagi) | [403](https://github.com/mlr-org/mlr3extralearners/issues/403) | [`SpatialML::grf()`](https://rdrr.io/cran/SpatialML/man/grf.html) | [LearnerRegrGRF](https://github.com/MomoNagi/mlr3learners.spatialML) |
 | [Imane Chadli](https://github.com/imanechadli2003) |[420](https://github.com/mlr-org/mlr3extralearners/issues/420) |  |  |
 | [Mountaha Ndoye](https://github.com/Takha65) |[268](https://github.com/mlr-org/mlr3extralearners/issues/268) |  | [LearnerClassifOPLS](https://github.com/Takha65/mlr3learners.ropls) |
 | [Antoine Debin](https://github.com/AntoineDbn) |[567](https://github.com/mlr-org/mlr3extralearners/issues/567) |  |  |
